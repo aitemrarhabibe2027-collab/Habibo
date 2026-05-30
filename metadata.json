@@ -1,0 +1,6 @@
+{
+  "name": "حوار الذكاء",
+  "description": "طاولة نقاش مستديرة يتحاور فيها عمالقة الذكاء الاصطناعي للوصول معاً لاستخلاص وتلخيص أفضل الأفكار والحلول وتصديرها كملف PDF",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
